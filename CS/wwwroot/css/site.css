@@ -25,7 +25,7 @@ html, body {
 }
 
 .text-danger {
-    color: var(--dxds-color-content-danger-default-rest);
+    color: var(--dxds-color-content-danger);
 }
 
 .valid.modified:not([type=checkbox]) {
@@ -37,7 +37,7 @@ html, body {
 }
 
 .validation-message {
-    color: var(--dxds-color-content-danger-default-rest);
+    color: var(--dxds-color-content-danger);
 }
 
 .button-link {
